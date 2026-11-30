@@ -100,6 +100,11 @@ img { max-width: 100%; display: block; }
     #07080c;
 }
 .copy { width: 100%; max-width: 34rem; text-align: center; z-index: 2; }
+
+/* Zigzag flip: flipped feature slides (s2, s4, s6) have <figure.phone> BEFORE
+   <div.copy> in the HTML. On mobile we use column-reverse so the copy still
+   sits above the phone; desktop ordering is handled in the min-width:900px block. */
+.slide--flip { flex-direction: column-reverse; }
 .pill-kicker {
   display: inline-flex;
   align-items: center;
@@ -281,14 +286,16 @@ li { margin: 8px 0; color: #dcdfe8; }
       radial-gradient(640px 520px at 66% 50%, rgba(255, 61, 138, 0.14), transparent 72%),
       #07080c;
   }
-  /* Zigzag: even feature slides put the phone left, copy right */
-  main > .slide:nth-child(even):not(#finish) {
-    flex-direction: row-reverse;
+  /* Zigzag flip: on flipped slides the phone is first in the DOM, so a normal
+     row layout already puts the phone LEFT and the copy RIGHT. Keep the glow
+     behind the phone (left) side. */
+  .slide--flip {
+    flex-direction: row;
     background:
       radial-gradient(640px 520px at 34% 50%, rgba(200, 240, 49, 0.14), transparent 72%),
       #07080c;
   }
-  main > .slide.accent-magenta:nth-child(even):not(#finish) {
+  .slide--flip.accent-magenta {
     background:
       radial-gradient(640px 520px at 34% 50%, rgba(255, 61, 138, 0.14), transparent 72%),
       #07080c;
