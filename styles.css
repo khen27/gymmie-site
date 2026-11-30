@@ -281,6 +281,18 @@ li { margin: 8px 0; color: #dcdfe8; }
       radial-gradient(640px 520px at 66% 50%, rgba(255, 61, 138, 0.14), transparent 72%),
       #07080c;
   }
+  /* Zigzag: even feature slides put the phone left, copy right */
+  main > .slide:nth-child(even):not(#finish) {
+    flex-direction: row-reverse;
+    background:
+      radial-gradient(640px 520px at 34% 50%, rgba(200, 240, 49, 0.14), transparent 72%),
+      #07080c;
+  }
+  main > .slide.accent-magenta:nth-child(even):not(#finish) {
+    background:
+      radial-gradient(640px 520px at 34% 50%, rgba(255, 61, 138, 0.14), transparent 72%),
+      #07080c;
+  }
   .copy { text-align: left; max-width: 460px; }
   .copy p { margin-left: 0; font-size: 18.5px; }
   .phone { width: min(315px, 26vw); border-radius: 44px; padding: 8px; }
