@@ -4,77 +4,119 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Gymmie — Meet your gym crew</title>
-  <meta name="description" content="Gymmie shows who’s training at your gym right now, helps you find a gym buddy, and turns shared interests into real meetups." />
+  <meta name="description" content="See who’s training at your gym right now, find a crew with your interests, and turn a chat into a real session." />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="scroller">
   <header class="nav">
-    <a class="wordmark" href="./">GYMMIE</a>
+    <a class="wordmark" href="#top">GYMMIE</a>
     <nav class="nav-links" aria-label="Site">
-      <a href="#story">The app</a>
       <a href="#support">Support</a>
       <a href="privacy/">Privacy</a>
       <a href="terms/">Terms</a>
     </nav>
   </header>
 
-  <main class="wrap">
-    <section class="hero">
-      <p class="kicker">Your gym, now social</p>
-      <h1>Meet the people who train where you do.</h1>
-      <p class="lede">Gymmie shows who’s at your gym right now, helps you find a gym buddy, and turns a room full of strangers into a crew you actually look forward to seeing.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="#story">See how it works</a>
-        <a class="btn btn-ghost" href="#support">Get support</a>
+  <nav class="dots" aria-label="Screens">
+    <a href="#top" aria-label="Live"></a>
+    <a href="#profile" aria-label="Profile"></a>
+    <a href="#events" aria-label="Events"></a>
+    <a href="#groups" aria-label="Groups"></a>
+    <a href="#chat" aria-label="Group chat"></a>
+    <a href="#inbox" aria-label="Inbox"></a>
+    <a href="#feed" aria-label="Feed"></a>
+  </nav>
+
+  <main>
+    <section class="slide" id="top">
+      <div class="copy">
+        <p class="kicker">01 · Your gym, now social</p>
+        <h1>See who’s training right now.</h1>
+        <p>Walk in and know who’s there, what they’re working, and whether they’re open to a spot.</p>
+      </div>
+      <figure class="phone">
+        <img src="images/01.jpg" alt="Live gym map and check-in" />
+      </figure>
+    </section>
+
+    <section class="slide" id="profile">
+      <div class="copy">
+        <p class="step">02</p>
+        <h2>Signal you’re open to say hi.</h2>
+        <p>A verified profile, your training style, and a status for between sets.</p>
+      </div>
+      <figure class="phone">
+        <img src="images/02.jpg" alt="Maya’s gym profile and status" />
+      </figure>
+    </section>
+
+    <section class="slide" id="events">
+      <div class="copy">
+        <p class="step">03</p>
+        <h2>Join the meetup. Or start one.</h2>
+        <p>RSVP in one tap. A time, a gym, and a reason to actually talk.</p>
+      </div>
+      <figure class="phone">
+        <img src="images/03.jpg" alt="Joining a Neon Friday gym event" />
+      </figure>
+    </section>
+
+    <section class="slide" id="groups">
+      <div class="copy">
+        <p class="step">04</p>
+        <h2>Find a crew with your interests.</h2>
+        <p>Powerlifting, run clubs, WODs, mobility. Join one, or start your own.</p>
+      </div>
+      <figure class="phone">
+        <img src="images/04.jpg" alt="Groups you can join by interest" />
+      </figure>
+    </section>
+
+    <section class="slide" id="chat">
+      <div class="copy">
+        <p class="step">05</p>
+        <h2>Plan the session in the group chat.</h2>
+        <p>Who’s squatting tomorrow, who can spot, and where you’re meeting after.</p>
+      </div>
+      <figure class="phone">
+        <img src="images/05.jpg" alt="525 Squad group chat planning a lift" />
+      </figure>
+    </section>
+
+    <section class="slide" id="inbox">
+      <div class="copy">
+        <p class="step">06</p>
+        <h2>Every connection, one inbox.</h2>
+        <p>Gym buddies, interest squads, and the chat for the meetup you just joined.</p>
+      </div>
+      <figure class="phone">
+        <img src="images/06.jpg" alt="Messages inbox with buddies, groups, and events" />
+      </figure>
+    </section>
+
+    <section class="slide" id="feed">
+      <div class="copy">
+        <p class="step">07</p>
+        <h2>Belong to your gym’s day.</h2>
+        <p>PRs, check-ins, and who’s training tonight — from people who actually go there.</p>
+      </div>
+      <figure class="phone">
+        <img src="images/07.jpg" alt="Community feed from the gym" />
+      </figure>
+    </section>
+
+    <section class="slide support-slide" id="support">
+      <div class="copy">
+        <p class="kicker">Support</p>
+        <h2>Questions or a safety report.</h2>
+        <p>We read every note and act on objectionable content within 24 hours.</p>
+        <p><a class="mail" href="mailto:karl@appblitz.ai">karl@appblitz.ai</a></p>
+        <p class="links">
+          <a href="privacy/">Privacy Policy</a>
+          <a href="terms/">Terms of Service</a>
+        </p>
       </div>
     </section>
-
-    <section class="story" id="story">
-      <article class="feature">
-        <div class="copy">
-          <h2>See who’s training right now.</h2>
-          <div class="bar"></div>
-          <p>Walk in and know who’s there, what they’re working on, and whether they’re open to a spot or a chat between sets.</p>
-        </div>
-        <img class="shot" src="images/live.jpg" alt="Gymmie home screen showing who’s checked in at a gym right now" />
-      </article>
-
-      <article class="feature reverse">
-        <img class="shot" src="images/events.jpg" alt="Gymmie event screen for joining a gym meetup" />
-        <div class="copy">
-          <h2>Join the meetup. Or start one.</h2>
-          <div class="bar magenta"></div>
-          <p>RSVP in one tap to sessions at your gym, or host your own. A color, a time, and a reason to say hi.</p>
-        </div>
-      </article>
-
-      <article class="feature">
-        <div class="copy">
-          <h2>Bond over the training you already love.</h2>
-          <div class="bar"></div>
-          <p>Find a powerlifting squad, a run club, or a morning crew. Group chat is where plans turn into “I’ll spot you.”</p>
-        </div>
-        <img class="shot" src="images/chat.jpg" alt="Gymmie group chat where lifters plan a session together" />
-      </article>
-    </section>
-
-    <section class="steps" aria-label="How Gymmie connects people">
-      <div class="step"><strong>1. Show up</strong><span>Check in so people nearby know you’re training.</span></div>
-      <div class="step"><strong>2. Signal</strong><span>Set a status when you’re open to a chat or a workout partner.</span></div>
-      <div class="step"><strong>3. Meet for real</strong><span>Message, join a crew, and turn it into a session at your gym.</span></div>
-    </section>
-
-    <section class="support" id="support">
-      <h2>Support</h2>
-      <p>Questions, account help, or a safety report — we read every one and act on objectionable content within 24 hours.</p>
-      <p><a class="mail" href="mailto:karl@appblitz.ai">karl@appblitz.ai</a></p>
-      <p class="links">
-        <a href="privacy/">Privacy Policy</a>
-        <a href="terms/">Terms of Service (EULA)</a>
-      </p>
-    </section>
-
-    <footer>Gymmie is for people 18 and older. You can delete your account anytime in the app.</footer>
   </main>
 </body>
 </html>
