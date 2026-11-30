@@ -10,10 +10,13 @@
   --line: rgba(255, 255, 255, 0.09);
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
 html:has(.scroller) { scroll-snap-type: y mandatory; }
 body {
   margin: 0;
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
   background: var(--bg);
   color: var(--text);
@@ -96,7 +99,7 @@ img { max-width: 100%; display: block; }
     radial-gradient(680px 340px at 50% 18%, rgba(255, 61, 138, 0.12), transparent 70%),
     #07080c;
 }
-.copy { max-width: 34rem; text-align: center; z-index: 2; }
+.copy { width: 100%; max-width: 34rem; text-align: center; z-index: 2; }
 .pill-kicker {
   display: inline-flex;
   align-items: center;
@@ -307,11 +310,14 @@ li { margin: 8px 0; color: #dcdfe8; }
   }
 }
 
-@media (max-width: 420px) {
+@media (max-width: 520px) {
   .nav { padding: 10px 14px; }
-  .nav-links { gap: 11px; }
-  .nav-links a { font-size: 12.5px; }
+  .brand-link { gap: 6px; }
+  .brand-link img { width: 22px; height: 22px; }
+  .wordmark { font-size: 11.5px; letter-spacing: 0.10em; }
+  .nav-links { gap: 10px; }
+  .nav-links a { font-size: 12px; }
   .phone { width: min(215px, 55vw); }
-  .slide { gap: 14px; padding: 64px 16px 22px; }
+  .slide { gap: 14px; padding: 64px 18px 22px; }
   .copy p { font-size: 15px; margin-top: 8px; }
 }
