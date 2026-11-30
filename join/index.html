@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join a Crew on Gymmie</title>
+  <meta name="description" content="You’ve been invited to train together on Gymmie. Download the app or hop straight into the group." />
+  <meta name="apple-itunes-app" content="app-id=6836771780" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Gymmie" />
+  <meta property="og:title" content="Join a Crew on Gymmie" />
+  <meta property="og:description" content="Train together on Gymmie — download on the App Store or open straight in the app." />
+  <meta property="og:image" content="https://khen27.github.io/gymmie-site/images/logo.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .join-wrap {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 88px 20px 40px;
+    }
+    .join-card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .join-logo {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 14px;
+    }
+    .join-kicker {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--volt);
+      background: rgba(200, 240, 49, 0.1);
+      border: 1px solid rgba(200, 240, 49, 0.28);
+      border-radius: 999px;
+      padding: 5px 12px;
+      margin-bottom: 12px;
+    }
+    .join-card h1 {
+      margin: 0 0 10px;
+      font-size: 26px;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+    .join-sub {
+      margin: 0 0 20px;
+      color: var(--dim);
+      font-size: 14.5px;
+      line-height: 1.5;
+    }
+    .code-box {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(200, 240, 49, 0.3);
+      border-radius: 14px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+    }
+    .code-box.visible { display: flex; }
+    .code-meta { text-align: left; }
+    .code-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--dim);
+    }
+    .code-val {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: var(--volt);
+      font-variant-numeric: tabular-nums;
+    }
+    .copy-btn {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .join-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .join-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 50px;
+      border-radius: 14px;
+      font-size: 15px;
+      font-weight: 800;
+      text-decoration: none;
+      padding: 12px 18px;
+      transition: transform 0.14s ease, opacity 0.14s ease;
+    }
+    .join-btn:active { transform: scale(0.985); }
+    .join-btn-primary {
+      background: var(--volt);
+      color: #090b0f;
+    }
+    .join-btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      border: 1px solid var(--line);
+    }
+    .join-footnote {
+      margin: 16px 0 0;
+      font-size: 12px;
+      color: var(--dim);
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand-link" href="../">
+      <img src="../images/logo.png" alt="" />
+      <span class="wordmark">GYMM<em>I</em>E</span>
+    </a>
+    <nav class="nav-links" aria-label="Site">
+      <a href="../">App</a>
+      <a href="../support/">Support</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../terms/">Terms</a>
+    </nav>
+  </header>
+
+  <main class="join-wrap">
+    <div class="join-card">
+      <img class="join-logo" src="../images/logo.png" alt="Gymmie" />
+      <span class="join-kicker" id="kicker">Crew Invite</span>
+      <h1 id="headline">Train together on Gymmie</h1>
+      <p class="join-sub" id="subtext">
+        Download Gymmie to finish quick setup and hop straight into the group.
+      </p>
+
+      <div class="code-box" id="codeBox">
+        <div class="code-meta">
+          <div class="code-label" id="codeLabel">Group invite code</div>
+          <div class="code-val" id="codeValue"></div>
+        </div>
+        <button type="button" class="copy-btn" id="copyBtn">Copy code</button>
+      </div>
+
+      <div class="join-actions">
+        <a
+          class="join-btn join-btn-primary"
+          id="storeBtn"
+          href="https://apps.apple.com/app/id6836771780"
+        >
+          Download on the App Store
+        </a>
+        <a
+          class="join-btn join-btn-secondary"
+          id="openAppBtn"
+          href="gymmie://"
+        >
+          Already have Gymmie? Open in App
+        </a>
+      </div>
+
+      <p class="join-footnote" id="footnote">
+        New to Gymmie? Tap Download — your invite code is copied so you can paste it in Groups → “Have a code?” right after setup.
+      </p>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var rawCode = (params.get('code') || params.get('group') || '').replace(/[^a-zA-Z0-9]/g, '');
+      var rawRef = (params.get('ref') || '').replace(/[^a-zA-Z0-9]/g, '');
+      var codeBox = document.getElementById('codeBox');
+      var codeLabel = document.getElementById('codeLabel');
+      var codeValue = document.getElementById('codeValue');
+      var copyBtn = document.getElementById('copyBtn');
+      var openAppBtn = document.getElementById('openAppBtn');
+      var storeBtn = document.getElementById('storeBtn');
+      var kicker = document.getElementById('kicker');
+      var headline = document.getElementById('headline');
+      var subtext = document.getElementById('subtext');
+      var footnote = document.getElementById('footnote');
+
+      var clipValue = '';
+
+      if (rawCode.length >= 4) {
+        var cleanCode = rawCode.toLowerCase();
+        clipValue = cleanCode.toUpperCase();
+        codeValue.textContent = clipValue;
+        codeBox.classList.add('visible');
+        var appUrl = 'gymmie:///group/join/' + encodeURIComponent(cleanCode);
+        if (rawRef) appUrl += '?ref=' + encodeURIComponent(rawRef);
+        openAppBtn.setAttribute('href', appUrl);
+      } else if (rawRef.length >= 3) {
+        clipValue = rawRef.toUpperCase();
+        kicker.textContent = 'Gymmie Invite';
+        headline.textContent = 'Join your gym friend on Gymmie';
+        subtext.textContent = 'See who’s training at your gym right now, connect with verified regulars, and join local crews.';
+        codeLabel.textContent = 'Invite code';
+        codeValue.textContent = clipValue;
+        codeBox.classList.add('visible');
+        footnote.textContent = 'Download Gymmie from the App Store or tap Open in App if it’s already installed.';
+        openAppBtn.setAttribute('href', 'gymmie:///welcome?ref=' + encodeURIComponent(clipValue));
+      }
+
+      function copyToClipboard(silent) {
+        if (!clipValue || !navigator.clipboard) return;
+        navigator.clipboard.writeText(clipValue).then(function () {
+          if (!silent) {
+            copyBtn.textContent = 'Copied!';
+            setTimeout(function () { copyBtn.textContent = 'Copy code'; }, 2000);
+          }
+        }).catch(function () {});
+      }
+
+      copyBtn.addEventListener('click', function () {
+        copyToClipboard(false);
+      });
+
+      storeBtn.addEventListener('click', function () {
+        copyToClipboard(true);
+      });
+    })();
+  </script>
+</body>
+</html>
