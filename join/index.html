@@ -212,7 +212,7 @@
         clipValue = cleanCode.toUpperCase();
         codeValue.textContent = clipValue;
         codeBox.classList.add('visible');
-        var appUrl = 'gymmie:///group/join/' + encodeURIComponent(cleanCode);
+        var appUrl = 'gymmie://group/join/' + encodeURIComponent(cleanCode);
         if (rawRef) appUrl += '?ref=' + encodeURIComponent(rawRef);
         openAppBtn.setAttribute('href', appUrl);
       } else if (rawRef.length >= 3) {
@@ -224,7 +224,7 @@
         codeValue.textContent = clipValue;
         codeBox.classList.add('visible');
         footnote.textContent = 'Download Gymmie from the App Store or tap Open in App if it’s already installed.';
-        openAppBtn.setAttribute('href', 'gymmie:///welcome?ref=' + encodeURIComponent(clipValue));
+        openAppBtn.setAttribute('href', 'gymmie://welcome?ref=' + encodeURIComponent(clipValue));
       }
 
       function copyToClipboard(silent) {
